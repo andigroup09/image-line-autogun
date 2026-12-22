@@ -62,3 +62,4 @@ Spend the first week auditioning presets with the browser open and the filter ma
 Image Line Autogun is a trademark of Image Line Software. This page is an independent user write-up and is not affiliated with or endorsed by Image Line. Plugin behavior and preset content may differ between versions.
 
 <!-- m:4bf8fe3e8d -->
+
